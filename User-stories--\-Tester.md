@@ -6,4 +6,4 @@
 1. Как администратор я хочу видеть журнал действий пользователя.
 1. Как администратор я хочу видеть список пользователей.
 
-![kohei-grandbluedreaming-grandblue-grin](https://user-images.githubusercontent.com/125285674/233990359-1ab9163a-5cd8-4c1d-85a3-d65cff08712c.gif)
+![image](https://user-images.githubusercontent.com/125285674/233990428-52ca12ad-8f8d-4175-850e-c6e9c5b783e0.png)
