@@ -1,4 +1,3 @@
 Охаё, я [Tester](https://github.com/Timakzel) этого проекта. В команде я занимаюсь тем, что тестирую наш проект. Нахожу в нем ошибки, предлагаю новые идеи и пути исправления старых ошибок.
 
-![image1](https://user-images.githubusercontent.com/125285674/233987758-bdc1112f-ae36-4a72-82b1-d385fc6f4df4.png)
-![2786470292_preview_Ёбанная монета](https://user-images.githubusercontent.com/125285674/233988152-eff664af-695f-4afb-841e-e929b2cf9c51.gif)
+![photo_2022-12-09_15-13-58](https://user-images.githubusercontent.com/125285674/233988453-4b20c4ce-d5ea-4bd5-8185-0ffa586d7aad.jpg)
